@@ -1,17 +1,15 @@
 import React from "react";
 import { Col, Row } from "react-bootstrap";
-import macOs from "../../Assets/TechIcons/Apple MacOSX.svg";
+import windows from "../../Assets/TechIcons/windows.svg";
+import archLinux from "../../Assets/TechIcons/Arch Linux Arch Hurd PNG.svg";
+import ubuntu from "../../Assets/TechIcons/ubuntu Logo PNG Vector (SVG) Free Download.svg";
+import proxmox from "../../Assets/TechIcons/proxmox.svg";
 import chrome from "../../Assets/TechIcons/Google Chrome.svg";
 import vsCode from "../../Assets/TechIcons/vscode.svg";
-import intelliJ from "../../Assets/TechIcons/intellij-idea.svg";
 
 function Toolstack() {
   return (
     <Row style={{ justifyContent: "center", paddingBottom: "50px" }}>
-      <Col xs={4} md={2} className="tech-icons">
-        <img src={macOs} alt="macOs" className="tech-icon-images" />
-        <div className="tech-icons-text">Mac Os</div>
-      </Col>
       <Col xs={4} md={2} className="tech-icons ">
         <img src={chrome} alt="Chrome" className="tech-icon-images" />
         <div className="tech-icons-text">Google Chrome</div>
@@ -22,8 +20,23 @@ function Toolstack() {
       </Col>
 
       <Col xs={4} md={2} className="tech-icons ">
-        <img src={intelliJ} alt="go" className="tech-icon-images" />
-        <div className="tech-icons-text">IntelliJ</div>
+        <img src={windows} alt="Windows" className="tech-icon-images" />
+        <div className="tech-icons-text">Windows</div>
+      </Col>
+
+      <Col xs={4} md={2} className="tech-icons ">
+        <img src={archLinux} alt="Arch Linux" className="tech-icon-images" />
+        <div className="tech-icons-text">Arch Linux</div>
+      </Col>
+
+      <Col xs={4} md={2} className="tech-icons ">
+        <img src={ubuntu} alt="Ubuntu" className="tech-icon-images" />
+        <div className="tech-icons-text">Ubuntu</div>
+      </Col>
+
+      <Col xs={4} md={2} className="tech-icons ">
+        <img src={proxmox} alt="Proxmox" className="tech-icon-images" />
+        <div className="tech-icons-text">Proxmox</div>
       </Col>
     </Row>
   );

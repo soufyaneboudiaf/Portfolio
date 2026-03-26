@@ -1,6 +1,6 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import myImg from "../../Assets/avatar.svg";
+import myImg from "../../Assets/Musashi.svg";
 import Tilt from "react-parallax-tilt";
 
 function Home2() {
@@ -13,43 +13,42 @@ function Home2() {
               LET ME <span className="purple"> INTRODUCE </span> MYSELF
             </h1>
             <p className="home-about-body">
-              I’m a Software Engineer who loves transforming ideas into
-              reliable, scalable products. Over time, I’ve explored several
-              technologies and found my passion in building high-performance
-              systems and intuitive user experiences.
+              I’m a Software Engineer who loves transforming ideas into reliable, scalable products. Over time, I’ve explored several technologies and found my passion in building high-performance systems and intuitive user experiences.
               <br />
               <br />
-              I’m proficient in
+              I’m comfortable working with
               <i>
                 <b className="purple">
                   {" "}
-                  JavaScript, C++, Rust, Node.js, and Java{" "}
+                  Python, C/C++, JavaScript, and Bash{" "}
                 </b>
               </i>
-              — and I enjoy working across both backend and frontend stacks.
+              —and I enjoy developing both backend systems and practical tools that solve real-world problems.
               <br />
               <br />
-              My key areas of interest include developing
+              My main areas of interest include
               <i>
                 <b className="purple">
                   {" "}
-                  Web Applications, Blockchain Solutions,{" "}
+                  Web Development, Machine Learning, and System Programming.{" "}
                 </b>
               </i>
-              and exploring new ways to bridge on-chain and off-chain systems.
-              <br />
-              <br />
-              Whenever possible, I love building projects with
-              <b className="purple"> Node.js </b> and modern frameworks like{" "}
+              I’m particularly interested in building
               <i>
-                <b className="purple">React.js</b> and{" "}
-                <b className="purple">Next.js</b>.
+                <b className="purple">
+                  {" "}
+                  intelligent applications, automating tasks, and understanding how systems work at a deeper level.{" "}
+                </b>
               </i>
+              <br />
+              <br />
+              Beyond academics, I like working on hands-on projects — from scripting and system tools to experimenting with
+              <b className="purple"> algorithms and data-driven applications </b> — always aiming to grow and push my limits as a developer.{" "}
             </p>
           </Col>
           <Col md={4} className="myAvtar">
             <Tilt>
-              <img src={myImg} className="img-fluid" alt="avatar" />
+              <img src={myImg} className="img-fluid rounded-circle" alt="musashi.svg" />
             </Tilt>
           </Col>
         </Row>
