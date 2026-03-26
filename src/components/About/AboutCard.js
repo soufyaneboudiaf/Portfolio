@@ -12,8 +12,8 @@ function AboutCard() {
             <br />
             <br />
             I enjoy building practical software and understanding how systems
-            work — from development to security. I work with Python, C/C++, and
-            JavaScript, and I like creating tools, automating tasks, and
+            work — from development to security. I work with Python, and
+            JavaScript, and I like creating tools, automating tasks,practicing on CTFs , and
             exploring real-world problems.
             <br />
             <br />
